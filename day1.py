@@ -11,4 +11,4 @@ print (type(exp))
 
 print(ip1.is_multicast)
 print (ip1.is_link_local)
-print(ip.is_loopback)
+print(ip1.is_loopback)
